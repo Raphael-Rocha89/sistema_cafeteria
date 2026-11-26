@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Café & Cia</title>
+</head>
+
+<body>
+    <header>
+        <h1 class="l-titulo">Café & Cia</h1>
+    </header>
+    <div class="c-lateral-e">
+        <div class="a-conteudo">
+            <h2>Bem-vindo à nossa cafeteria!</h2>
+            <p>Um lugar especial para apreciar bons cafés e momentos agradáveis.</p>
+        </div>
+        <div class="b-conteudo">
+            <h2>Nosso espaço</h2>
+            <p>Oferecemos cafés, bolos e deliciosos lanches para todos os gostos.</p>
+        <button class="b-cardapio" onclick="window.location.href='menu.html'">Nosso cardápio</button>
+        </div>
+    </div>
+    <div class="carrossel">
+        <div class="imagens">
+            <img class="ativa" src="https://tse4.mm.bing.net/th/id/OIP.lAoQR4E1LPodW8jkFjGPKAHaE8?r=0&pid=Api&h=220&P=0">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.hZyU000At-sv0ZUhh5bomQHaE8?r=0&pid=Api&h=220&P=0">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.GjCtgWRxpr_58MWHAnn_CwHaFE?r=0&pid=Api&h=220&P=0">
+        </div>
+        <div class="botoes">
+            <button onclick="mudarImagem(-1)"> << </button>
+            <button onclick="mudarImagem(1)"> >> </button>
+        </div>
+    </div>
+    <hr>
+</body>
+
+</html>

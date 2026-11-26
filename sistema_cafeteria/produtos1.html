@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Doces</title>
+</head>
+
+<body>
+    <header>
+        <button class="v-pagina" onclick="window.location.href='menu.html'"> < </button>
+                <div class="t-conjunto">
+                    <h1 class="p-titulo">Doces</h1>
+                    <h2 class="p-stitulo">Quando o assunto é adoçar o dia nós somos os melhores!</h2>
+                </div>
+    </header>
+    <div id="p-menu" class="oculto">
+        <div class="p-imagens">
+            <img id="Pimagem" src="">
+        </div>
+        <div class="p-conteudo">
+            <div class="p-compra">
+                <h3 id="Pnome"></h3>
+                <h1 id="Ppreco"></h1>
+            </div>
+            <p id="Pdescricao"></p>
+            <h3 id="Pavaliacao"></h3>
+        </div>
+        <button id="btn-comprar" class="oculto">Comprar</button>
+        <button id="btn-fechar" class="oculto" onclick="fecharMenu()">X</button>
+    </div>
+    <h3 class="t-produtos">Bolos</h3>
+    <div class="g-produtos">
+        <div class="c-produto" onclick= "exibirProduto('boloChocolate')">
+            <div class="c-imagem"><img src="https://tse2.explicit.bing.net/th/id/OIP.VwAKYMTbwTAvFteCWvQ0PQHaEK?r=0&pid=Api&h=220&P=0"></div>
+            <div class="p-informacoes">
+                <h3 class="n-produto">Bolo de chocolate</h3>
+                <h3 class="p-produto">R$29,90</h3>
+            </div>
+            <h4 class="a-produto">Avaliações 8/10</h4>
+        </div>
+        <div class="c-produto" onclick="exibirProduto('boloMorango')">
+            <div class="c-imagem"><img src="https://tse2.mm.bing.net/th/id/OIP.c9v3mi7BM_TPIaNu6XE_-wHaFk?r=0&pid=Api&h=220&P=0"></div>
+            <div class="p-informacoes">
+                <h3 class="n-produto">Bolo de morango</h3>
+                <h3 class="p-produto">R$22,50</h3>
+            </div>
+            <h4 class="a-produto">Avaliações 10/10</h4>
+        </div>
+        <div class="c-produto" onclick="exibirProduto('boloCenoura')">
+            <div class="c-imagem"><img src="https://tse3.mm.bing.net/th/id/OIP.ykvAWmcHAKz3ytqFziDn-gHaE8?r=0&pid=Api&h=220&P=0"></div>
+            <div class="p-informacoes">
+                <h3 class="n-produto">Bolo de cenoura</h3>
+                <h3 class="p-produto">R$35,00</h3>
+            </div>
+            <h4 class="a-produto">Avaliações 9/10</h4>
+        </div>
+        <div class="c-produto" onclick="exibirProduto('boloLimao')">
+            <div class="c-imagem"><img src="https://tse2.mm.bing.net/th/id/OIP.qGUGZC1ipO2wsYygw0CBwgHaE8?r=0&pid=Api&h=220&P=0"></div>
+            <div class="p-informacoes">
+                <h3 class="n-produto">Bolo de limão</h3>
+                <h3 class="p-produto">R$29,90</h3>
+            </div>
+            <h4 class="a-produto">Avaliações 7.5/10</h4>
+        </div>
+        <div class="c-produto" onclick="exibirProduto('boloBaunilha')">
+            <div class="c-imagem"><img src="https://tse3.mm.bing.net/th/id/OIP.BFx1LjxIMl5HsHjhc554ugHaE2?r=0&pid=Api&h=220&P=0"></div>
+            <div class="p-informacoes">
+                <h3 class="n-produto">Bolo de baunilha</h3>
+                <h3 class="p-produto">R$22,50</h3>
+            </div>
+            <h4 class="a-produto">Avaliações 9.5/10</h4>
+        </div>
+    </div>
+    <h3 class="ts-produtos">Mousses</h3>
+    <div class="g-produtos">
+        <div class="c-produto">
+            <div class="c-imagem"><img src="https://tse1.mm.bing.net/th/id/OIP.NJvCSmLhP5S6tIB1iqGWhAHaHa?r=0&pid=Api&h=220&P=0"></div>
+            <div class="p-informacoes">
+                <h3 class="n-produto">Mousse de maracujá</h3>
+                <h3 class="p-produto">R$15,90</h3>
+            </div>
+            <h4 class="a-produto">Avaliações 9.5/10</h4>
+        </div>
+        <div class="c-produto">
+            <div class="c-imagem"><img src="https://tse4.mm.bing.net/th/id/OIP.PYmzpJSUjkbKgH6dj7E9_QHaEK?r=0&pid=Api&h=220&P=0"></div>
+            <div class="p-informacoes">
+                <h3 class="n-produto">Mousse de limão</h3>
+                <h3 class="p-produto">R$18,50</h3>
+            </div>
+            <h4 class="a-produto">Avaliações 9/10</h4>
+        </div>
+        <div class="c-produto">
+            <div class="c-imagem"><img src="https://tse1.mm.bing.net/th/id/OIP.TeGfdkwYINhxBmA5khDmQwHaFj?r=0&pid=Api&h=220&P=0"></div>
+            <div class="p-informacoes">
+                <h3 class="n-produto">Mousse de chocolate</h3>
+                <h3 class="p-produto">R$18,50</h3>
+            </div>
+            <h4 class="a-produto">Avaliações 10/10</h4>
+        </div>
+        <div class="c-produto">
+            <div class="c-imagem"><img src="https://tse3.explicit.bing.net/th/id/OIP.zAHPmBo4kGgHhiCVz_2lZwHaE8?r=0&pid=Api&h=220&P=0"></div>
+            <div class="p-informacoes">
+                <h3 class="n-produto">Mousse de leite ninho</h3>
+                <h3 class="p-produto">R$15,90</h3>
+            </div>
+            <h4 class="a-produto">Avaliações 8.5/10</h4>
+        </div>
+    </div>
+    <h3 class="ts-produtos">Especiais</h3>
+</body>
+
+</html>
